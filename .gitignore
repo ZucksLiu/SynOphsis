@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+exps/
+outputs/
+wandb/
+*.pt
+*.pth
+samples/
+*.png
+# the README's logo (the paper's eye and wordmark); the teaser is a GIF (2026-12-02)
+!/assets/logo.png
+*.jpg
