@@ -29,9 +29,9 @@
 
 ## 🔥 News
 
-- **2026-12**: first release of the model, sampling, evaluation and 2D-to-2D generation code, and of SynOphsis on a
-  Hugging Face Space that anyone can run with their own data ([Usage](#-usage)). The training code will follow with the
-  peer-reviewed version of the paper.
+- **2026-12**: first release of the code (model definition, sampling, evaluation and 2D-to-2D generation) and of a
+  Hugging Face Space where anyone can run SynOphsis on their own data ([Usage](#-usage)). The model weights are not
+  distributed; the Space runs them. The training code will follow with the peer-reviewed version of the paper.
 
 ## 📖 Introduction
 
@@ -157,9 +157,10 @@ images.
 
 `evaluate_uncond.py` generates samples without conditions and reports FID for 2D images and FVD for thin and thick volumes,
 each in a standard feature space (InceptionV3 / R3D-18, weights under `$TORCH_HOME`) and in the DINOv3 feature space of
-`--ckpt-path-2d` / `--ckpt-path-3d`. `evaluate_cond.py` generates a volume and its en-face image from a partial observation
-(the middle, first or last slice, three slices, the en-face image, or the en-face image with slices) and reports PSNR, SSIM
-and D-LPIPS (DINOv3 feature distance) for the volume and the en-face image. Examples are in `scripts/eval_uncond.sh` and
+`--ckpt-path-2d` / `--ckpt-path-3d`. `evaluate_cond.py` completes a volume from a partial observation (the middle, first
+or last slice, three slices, the en-face image, or the en-face image with slices) and reports PSNR, SSIM and D-LPIPS
+(DINOv3 feature distance) for the volume. When the en-face image is not given, it is generated with the volume and scored
+the same way. Examples are in `scripts/eval_uncond.sh` and
 `scripts/eval_cond.sh`; the defaults are the paper's sampling settings (SDE, 100 steps, cfg 1.0, seed 0). Both run on one
 GPU or under `torchrun`.
 
