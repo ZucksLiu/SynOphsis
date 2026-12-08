@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://arxiv.org/abs/2612.10113"><img src="https://img.shields.io/badge/arXiv-2612.10113-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://zucksliu.github.io/SynOphsis-page/"><img src="https://img.shields.io/badge/Project%20page-SynOphsis-0f766e?logo=googlechrome&logoColor=white" alt="Project page"></a>
   <a href="https://huggingface.co/spaces/zucksliu/SynOphsis"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Hugging%20Face%20Space-ffd21e" alt="Demo"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey" alt="License"></a>
@@ -201,7 +201,7 @@ The code is licensed under the Creative Commons Attribution-NonCommercial-ShareA
   author  = {Xu, Yuekai and Liu, Zixuan and Honjaya, Aaron and Wu, Yue and
              Shapiro, Linda and Usuyama, Naoto and Zhang, Sheng and Qin, Guanghui and
              Naumann, Tristan and Lee, Aaron and Poon, Hoifung and Wang, Sheng},
-  journal = {Under review},
+  journal = {arXiv preprint arXiv:2612.10113},
   year    = {2026}
 }
 ```
